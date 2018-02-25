@@ -1,6 +1,6 @@
 The server won't need much. You'll need:
 
-* A server able to run Symfony 4 (PHP 7.1, probably Apache)
+* A server able to run Symfony 4 (PHP 7.1+, probably Apache)
 * Git installed on your server
 * Composer up and running
 
